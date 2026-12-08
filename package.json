@@ -1,0 +1,19 @@
+{
+  "name": "saucedemo-playwright",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript UI test suite for saucedemo.com",
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc -p .",
+    "report": "playwright show-report",
+    "test:headed": "playwright test --headed"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
